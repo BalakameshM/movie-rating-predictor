@@ -1,0 +1,17 @@
+# Core essentials
+pandas
+numpy
+scikit-learn
+joblib
+
+# Visualization (optional for debugging)
+matplotlib
+seaborn
+
+# Web framework (for API)
+fastapi
+uvicorn
+
+# Optional CI/CD and linting tools
+pytest
+flake8

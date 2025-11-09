@@ -1,0 +1,14 @@
+{
+  "project": "movie-rating-predictor",
+  "version": "1.0.0",
+  "model_name": "Linear Regression",
+  "features": [
+    "budget_millionusd",
+    "votes_count",
+    "duration_min"
+  ],
+  "target": "imdb_score",
+  "artifact": "models\\movie_rating_model.joblib",
+  "scaler": "models\\movie_scaler.joblib",
+  "sha256": "0306a37f96f6329f4f3b9f2d35ca93034a87f8cffae0061b6546de22e1269fad"
+}

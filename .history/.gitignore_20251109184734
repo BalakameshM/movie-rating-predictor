@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pytest_cache/
+
+# Venvs
+.venv/
+venv/
+
+# Notebooks & data you don't need in the image
+notebooks/
+data/
+
+# Local artifacts not needed at runtime (optional)
+artifacts/
+
+# Git
+.git/
+.gitignore
+
+# OS/editor cruft
+.DS_Store
+Thumbs.db
